@@ -1,0 +1,8 @@
+streamlit==1.37.1
+PyMuPDF==1.24.9       # fitz import
+pdf2image==1.17.0     # convert PDF pages to images for OCR
+pillow==10.4.0
+pytesseract==0.3.13
+opencv-python-headless==4.10.0.84
+numpy==2.0.1
+pandas==2.2.2
